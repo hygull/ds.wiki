@@ -4,8 +4,8 @@
 *** 
 ### To insert a node at the beginning of the linked list  
 * `func InsertSllNodeAtBeginning(node *Node) *Node`  
-___
+***
 ### To insert a node at the end of the linked list
-+ `func InsertSllNodeAtEnd(node *Node) *Node`  
----
+* `func InsertSllNodeAtEnd(node *Node) *Node`  
+***
   
