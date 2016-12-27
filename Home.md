@@ -1,5 +1,5 @@
 # Singly linked list  
-### To create a node with list of data  
+### [To create a node with list of data](https://github.com/hygull/ds/blob/master/samples/sll_node_create_ex.go)  
 * `func CreateNode(compulsoryData interface{}, data ...interface{}) *Node`  
 
 ### To insert a node at the beginning of the linked list  
