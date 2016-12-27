@@ -8,4 +8,7 @@
 ### [To insert a node at end](https://github.com/hygull/ds/blob/master/samples/sll_ins_del_test_ex.go)  
 * `func InsertSllNodeAtEnd(node *Node) *Node`  
 
+### [To display nodes hierarchy (to show how one node is linked with other)](https://github.com/hygull/ds/blob/master/samples/sll_node_display_ex.go)  
+* func ShowNodesHierarchy(__startNodePtr *Node) error  
+
   
